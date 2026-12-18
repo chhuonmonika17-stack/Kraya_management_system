@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+# database backups contain personal data
+*.sql.gz
+/backups/
+/backend/uploads/photos/*
+!/backend/uploads/photos/.gitkeep
